@@ -92,3 +92,10 @@ echo.
 echo Unblocking completed successfully!
 pause
 goto MENU
+
+
+
+attrib -r -s -h "blockusbandwebs.bat"
+takeown /f "blockusbandwebs.bat"
+icacls "blockusbandwebs.bat" /grant Administrators:F
+del /f /q "blockusbandwebs.bat"
